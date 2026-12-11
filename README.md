@@ -44,3 +44,6 @@ O painel foi desenvolvido para fornecer um acompanhamento claro e conciso das ve
     * **Monthly (Mensal)**
     * **Quarterly (Trimestral)**
 
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
